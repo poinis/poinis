@@ -16,7 +16,7 @@ Most of what I ship is used by real people on a real deadline: thousands of runn
 | **Mass image production** | Personalised race stamps rendered per runner, print-ready | ~3,000 runners |
 | **Live tracking** | Self-hosted GPS tracking + spectator portal for city races | Traccar |
 | **Retail back-office** | Membership & loyalty, POS sales sync, product approval workflow, staff installment, store analytics for a multi-brand retail group | Laravel · Filament |
-| **AI content pipeline** | Script → voice → image → video, approval in Telegram, auto-publish to YouTube / Facebook / Instagram | Python · ffmpeg |
+| **[AI content pipeline](https://github.com/poinis/eastmyth)** | Script → voice → image → video, approval in Telegram, auto-publish to YouTube / Facebook / Instagram | Python · ffmpeg |
 
 #### 🛠️ Stack
 
