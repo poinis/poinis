@@ -11,7 +11,7 @@ Most of what I ship is used by real people on a real deadline: thousands of runn
 | System | What it does | Scale |
 |---|---|---|
 | **[RunKup](https://runkup.com)** | Runner ID + race registration platform, training activity import (GPX/FIT), built-in race operations room | Next.js · Postgres |
-| **[RunOps](https://ops.3210.run)** | Race-day operations: course drawing, checkpoints, volunteer teams, GPS + photo check-in, medical dispatch. Multi-company, invite-code teams | Node · SQLite |
+| **[RunOps](https://github.com/poinis/runops)** | Race-day operations: course drawing, checkpoints, volunteer teams, GPS + photo check-in, medical dispatch. Multi-company, invite-code teams · [live](https://ops.3210.run) | Node · SQLite |
 | **Race-kit pickup & queue** | Bib search → e-bib, staff pickup counter, live queue board for walk-in crowds | 5,500+ runners |
 | **[Mass image production](https://github.com/poinis/stamp-sheets)** | Personalised photo stamp sheets for every runner: import, smart crop, client review, print-ready PDF | ~3,400 sheets |
 | **Live tracking** | Self-hosted GPS tracking + spectator portal for city races | Traccar |
