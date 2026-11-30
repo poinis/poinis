@@ -14,7 +14,7 @@ Most of what I ship is used by real people on a real deadline: thousands of runn
 | **[RunOps](https://github.com/poinis/runops)** | Race-day operations: course drawing, checkpoints, volunteer teams, GPS + photo check-in, medical dispatch. Multi-company, invite-code teams · [live](https://ops.3210.run) | Node · SQLite |
 | **[Race-kit pickup & queue](https://github.com/poinis/pickup-queue)** | Bib search → e-bib, staff pickup counter, live queue board for walk-in crowds | 5,500+ runners |
 | **[Mass image production](https://github.com/poinis/stamp-sheets)** | Personalised photo stamp sheets for every runner: import, smart crop, client review, print-ready PDF | ~3,400 sheets |
-| **Live tracking** | Self-hosted GPS tracking + spectator portal for city races | Traccar |
+| **[Live tracking](https://github.com/poinis/race-tracking)** | Self-hosted GPS safety tracking: runner portal, web SOS, medic monitor for stopped runners, live race view | Traccar · Node |
 | **Retail back-office** | Membership & loyalty, POS sales sync, product approval workflow, staff installment, store analytics for a multi-brand retail group | Laravel · Filament |
 | **[AI content pipeline](https://github.com/poinis/eastmyth)** | Script → voice → image → video, approval in Telegram, auto-publish to YouTube / Facebook / Instagram | Python · ffmpeg |
 | **[MCP Hub](https://github.com/poinis/mcp-hub)** | MCP server shared by a team of chat bots and Claude Code: team memory with Thai search + YouTube / FB / IG analytics, per-person roles | Node · SQLite |
