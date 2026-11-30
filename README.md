@@ -13,7 +13,7 @@ Most of what I ship is used by real people on a real deadline: thousands of runn
 | **[RunKup](https://runkup.com)** | Runner ID + race registration platform, training activity import (GPX/FIT), built-in race operations room | Next.js · Postgres |
 | **[RunOps](https://ops.3210.run)** | Race-day operations: course drawing, checkpoints, volunteer teams, GPS + photo check-in, medical dispatch. Multi-company, invite-code teams | Node · SQLite |
 | **Race-kit pickup & queue** | Bib search → e-bib, staff pickup counter, live queue board for walk-in crowds | 5,500+ runners |
-| **Mass image production** | Personalised race stamps rendered per runner, print-ready | ~3,000 runners |
+| **[Mass image production](https://github.com/poinis/stamp-sheets)** | Personalised photo stamp sheets for every runner: import, smart crop, client review, print-ready PDF | ~3,400 sheets |
 | **Live tracking** | Self-hosted GPS tracking + spectator portal for city races | Traccar |
 | **Retail back-office** | Membership & loyalty, POS sales sync, product approval workflow, staff installment, store analytics for a multi-brand retail group | Laravel · Filament |
 | **[AI content pipeline](https://github.com/poinis/eastmyth)** | Script → voice → image → video, approval in Telegram, auto-publish to YouTube / Facebook / Instagram | Python · ffmpeg |
