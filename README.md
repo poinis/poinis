@@ -17,6 +17,7 @@ Most of what I ship is used by real people on a real deadline: thousands of runn
 | **Live tracking** | Self-hosted GPS tracking + spectator portal for city races | Traccar |
 | **Retail back-office** | Membership & loyalty, POS sales sync, product approval workflow, staff installment, store analytics for a multi-brand retail group | Laravel · Filament |
 | **[AI content pipeline](https://github.com/poinis/eastmyth)** | Script → voice → image → video, approval in Telegram, auto-publish to YouTube / Facebook / Instagram | Python · ffmpeg |
+| **[MCP Hub](https://github.com/poinis/mcp-hub)** | MCP server shared by a team of chat bots and Claude Code: team memory with Thai search + YouTube / FB / IG analytics, per-person roles | Node · SQLite |
 
 #### 🛠️ Stack
 
